@@ -1,0 +1,35 @@
+onboarding = false
+
+[keys]
+prefix = 'ctrl+\'
+focus_pane_left = "prefix+ctrl+b"
+focus_pane_right = "prefix+ctrl+f"
+focus_pane_up = "prefix+ctrl+p"
+focus_pane_down = "prefix+ctrl+n"
+new_tab = "prefix+ctrl+w"
+zoom = "prefix+ctrl+r"
+detach = "prefix+ctrl+k"
+focus_agent = "prefix+alt+1..9"
+close_pane = "prefix+ctrl+x"
+split_vertical = "prefix+ctrl+h"
+split_horizontal = "prefix+ctrl+v"
+
+[[keys.command]]
+key = "prefix+left"
+type = "shell"
+command = "herdr pane swap --direction left"
+
+[[keys.command]]
+key = "prefix+right"
+type = "shell"
+command = "herdr pane swap --direction right"
+
+[[keys.command]]
+key = "prefix+up"
+type = "shell"
+command = "herdr pane swap --direction up"
+
+[[keys.command]]
+key = "prefix+down"
+type = "shell"
+command = "herdr pane swap --direction down"
